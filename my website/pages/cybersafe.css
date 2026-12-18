@@ -65,3 +65,36 @@ body {
     background-color: var(--accent);
     color: var(--primary);
 }
+.main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.main section {
+    background-color: var(--white);
+    margin-bottom: 24px;
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.main h2 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.main h3 {
+    color: var(--secondary);
+}
+
+
+.main .welcome-section {
+    text-align: center;
+    padding: 38px 24px;
+}
+
+.welcome-section h2 {
+    font-size: 2rem;
+}
